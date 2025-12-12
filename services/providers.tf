@@ -12,5 +12,6 @@ terraform {
   }
 }
 
-provider "github" {
+provider "azurerm" {
+  features { }
 }

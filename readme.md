@@ -6,9 +6,17 @@ It enables me to connect to things like a keyvault for secrets
 
 ## Aim
 
-The aim of this repo was to provide a starting point for the infrastructure.  This will create a Azure Container Apps Environment and the other items linked to it:
+The aim of this repo was to provide a starting point for running some of my side projects in Azure.
 
+This will create:
+
+* Container App Environment
 * Keyvault for secrets etc
 * Storage Account (for mounted drives)
 
-Then services I can create will be able to just use this existing infrastructure
+Then services I create will then use this platform.
+
+I will also look at adding managed identies to deploy to the environment.
+
+These will be based on repos tagged with azure-container-apps
+

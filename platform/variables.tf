@@ -9,7 +9,7 @@ variable "location" {
   nullable    = false
 }
 
-variable "environment_name" {
+variable "project_name" {
   type     = string
   nullable = false
 }
